@@ -1,0 +1,33 @@
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcresult
+
+# Firebase client configuration stays on the developer's machine.
+PetCare/GoogleService-Info.plist
+**/GoogleService-Info.plist
+
+# Local emulator state, logs, credentials and signing material.
+.firebase/
+firebase-debug*.log
+*-debug.log
+*.log
+.env
+.env.*
+!.env.example
+*service-account*.json
+*serviceAccount*.json
+*.p8
+*.p12
+*.mobileprovision
+*.pem
+
+# User databases and generated archives.
+*.store
+*.store-*
+*.sqlite
+*.sqlite-*
+*.ipa
+*.xcarchive

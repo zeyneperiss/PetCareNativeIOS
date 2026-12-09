@@ -1,0 +1,107 @@
+[
+  {
+    "asset": "BrandDog",
+    "source": "daily_imgPetCareIconDogBrand.svg",
+    "width": "24",
+    "height": "24",
+    "bytes": 533
+  },
+  {
+    "asset": "BrandCat",
+    "source": "daily_imgIkonCat.svg",
+    "width": "21",
+    "height": "21",
+    "bytes": 700
+  },
+  {
+    "asset": "AvatarDog",
+    "source": "daily_imgPetCareIconDogBrand1.svg",
+    "width": "25",
+    "height": "25",
+    "bytes": 740
+  },
+  {
+    "asset": "AvatarCat",
+    "source": "daily_imgIkonDog.svg",
+    "width": "25",
+    "height": "25",
+    "bytes": 755
+  },
+  {
+    "asset": "InlineDog",
+    "source": "customers_imgPetCareIconDogBrand1.svg",
+    "width": "20",
+    "height": "20",
+    "bytes": 698
+  },
+  {
+    "asset": "InlineCat",
+    "source": "customers_imgPetCareIconCatBrand.svg",
+    "width": "20",
+    "height": "20",
+    "bytes": 719
+  },
+  {
+    "asset": "CarePlus",
+    "source": "daily_imgIkonPlus.svg",
+    "width": "22",
+    "height": "22",
+    "bytes": 357
+  },
+  {
+    "asset": "CareCheck",
+    "source": "daily_imgIkonCheck.svg",
+    "width": "19",
+    "height": "19",
+    "bytes": 341
+  },
+  {
+    "asset": "ReminderChevron",
+    "source": "daily_imgIkonChevron.svg",
+    "width": "15",
+    "height": "15",
+    "bytes": 336
+  },
+  {
+    "asset": "AddCustomer",
+    "source": "customers_imgIkonPlus.svg",
+    "width": "26",
+    "height": "26",
+    "bytes": 359
+  },
+  {
+    "asset": "CustomerSearch",
+    "source": "customers_imgIkonSearch.svg",
+    "width": "19",
+    "height": "19",
+    "bytes": 651
+  },
+  {
+    "asset": "CustomerChevron",
+    "source": "customers_imgIkonChevron.svg",
+    "width": "16",
+    "height": "16",
+    "bytes": 312
+  },
+  {
+    "asset": "TabDaily",
+    "source": "daily_imgPetCareIconCalendarBrand.svg",
+    "width": "24",
+    "height": "24",
+    "bytes": 551
+  },
+  {
+    "asset": "TabCustomers",
+    "source": "daily_imgIkonCalendar.svg",
+    "width": "24",
+    "height": "24",
+    "bytes": 1072
+  },
+  {
+    "asset": "TabSettings",
+    "source": "daily_imgIkonCalendar1.svg",
+    "width": "24",
+    "height": "24",
+    "bytes": 599
+  }
+]
